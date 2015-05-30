@@ -3,6 +3,11 @@ Gmail
 
 In case you are facing issues in accessing your Gmail account you can use https://accounts.google.com/DisplayUnlockCaptcha to unlock your account.
 
+Outlook.com
+===========
+
+In case you are facing issues in accessing your Outlook.com account, you can try to enable the 'Two-Factor Verification' (https://account.live.com/proofs/Manage) and setup an app password (https://account.live.com/proofs/AppPassword), which you then use for the ownCloud mail app.
+
 IMAP Server errors
 ==================
 
