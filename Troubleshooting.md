@@ -29,3 +29,20 @@ to the constructor parameters of ```Horde_Imap_Client_Socket``` inside ```lib/ac
      ));
 
 This way you can debug errors even if you use SSL/TLS connections.
+
+Dovecot
+=======
+If your dovecot prefixes all folders with INBOX.* oC Mail does not work correcty. 
+
+Check it here:
+```
+/etc/dovecot/dovecot.conf
+namespace inbox {
+        separator = .
+        # prefix = INBOX.
+        prefix =
+        inbox = yes
+        type = private
+}
+```
+
